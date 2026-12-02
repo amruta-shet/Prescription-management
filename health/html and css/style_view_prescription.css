@@ -1,0 +1,299 @@
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f6f9;
+    margin:0;
+    padding:20px;
+}
+
+
+
+/* PAGE TITLE */
+
+.main-title{
+    text-align:center;
+    color:#2c3e50;
+    margin-bottom:30px;
+}
+
+
+
+/* PRESCRIPTION CARD */
+
+.prescription-card{
+    background:white;
+    padding:25px;
+    margin-bottom:30px;
+    border-radius:15px;
+    box-shadow:0 3px 15px rgba(0,0,0,0.1);
+}
+
+
+
+/* TOP SECTION */
+
+.top-section{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:2px solid #eee;
+    padding-bottom:15px;
+    margin-bottom:20px;
+}
+
+
+
+/* HOSPITAL NAME */
+
+.hospital-name{
+    font-size:24px;
+    color:#27ae60;
+    font-weight:bold;
+}
+
+
+
+/* DOCTOR DETAILS */
+
+.doctor-details{
+    text-align:right;
+    color:#555;
+}
+
+
+
+/* MEDICINE + TEST SECTION */
+
+.main-flex{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:20px;
+    margin-top:20px;
+}
+
+
+
+/* LEFT SIDE */
+
+.left-box{
+    width:48%;
+}
+
+
+
+/* RIGHT SIDE */
+
+.right-box{
+    width:48%;
+}
+
+
+
+/* COLUMN ALIGNMENT */
+
+.left-box,
+.right-box{
+    display:flex;
+    flex-direction:column;
+}
+
+
+
+/* SECTION TITLES */
+
+.section-title{
+    color:#27ae60;
+    margin-top:20px;
+    margin-bottom:10px;
+}
+
+
+
+/* MEDICINE + TEST BOX */
+
+.medicine-box,
+.test-box{
+    background:#fafafa;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:10px;
+    border-left:5px solid #27ae60;
+}
+
+
+
+/* TEST COLOR */
+
+.test-box{
+    border-left:5px solid #e67e22;
+}
+
+
+
+/* VIEW REPORT BUTTON */
+
+.view-btn{
+    display:inline-block;
+    margin-top:10px;
+    background:#27ae60;
+    color:white;
+    padding:8px 14px;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+
+
+/* HIDDEN REPORT */
+
+.hidden-report{
+    color:red;
+    font-weight:bold;
+}
+
+
+
+/* SUGGESTION BOX */
+
+.suggestion-box{
+    background:#fdfdfd;
+    padding:15px;
+    border-radius:10px;
+    border-left:5px solid #3498db;
+}
+
+
+
+/* BUTTON SECTION */
+
+.button-section{
+    margin-top:25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+
+
+/* BUTTONS */
+
+.download-btn,
+.reminder-btn{
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    color:white;
+    font-size:15px;
+}
+
+
+
+/* DOWNLOAD BUTTON */
+
+.download-btn{
+    background:#2ecc71;
+}
+
+
+
+/* REMINDER BUTTON */
+
+.reminder-btn{
+    background:#3498db;
+}
+
+
+
+/* MODAL BACKGROUND */
+
+.modal{
+
+    display:none;
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.4);
+
+    z-index:999;
+
+    justify-content:center;
+    align-items:center;
+}
+
+
+
+/* POPUP WINDOW */
+
+.modal-content{
+
+    width:70%;
+    height:80%;
+
+    background:white;
+
+    border-radius:15px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+
+    animation:popup 0.3s ease;
+}
+
+
+
+/* IFRAME */
+
+#reminderFrame{
+
+    width:100%;
+    height:100%;
+
+    border:none;
+}
+
+
+
+/* CLOSE BUTTON */
+
+.close-btn{
+
+    position:absolute;
+
+    top:10px;
+    right:20px;
+
+    font-size:30px;
+
+    cursor:pointer;
+
+    color:red;
+
+    z-index:1000;
+}
+
+
+
+/* POPUP ANIMATION */
+
+@keyframes popup{
+
+    from{
+        transform:scale(0.8);
+        opacity:0;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}

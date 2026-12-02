@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Patient Registration</title>
+    <link rel="stylesheet" href="reg.css">
+
+    <!--<link rel="stylesheet" href="style.css">-->
+    <!--
+        /*function registerr(){
+           alert("registered successfully");
+            window.open("log.html");
+        }*/function registerr() {
+    /*let name = document.getElementById("name").value.trim();
+    let password = document.getElementById("password").value.trim();
+
+    // 🔴 Check if fields are empty
+    if (name === "" || password === "") {
+        alert("Please fill all fields");
+        return false; // ⛔ stop further execution
+    }*/
+
+    // ✅ Generate Patient ID
+    let patientID = "PAT" + Math.floor(1000+Math.random()*9000);
+    // ✅ Store data
+    localStorage.setItem("patientID", patientID);
+    //localStorage.setItem("patientName", name);
+
+    // ✅ Success message
+    alert("Registration Successful!\nYour Patient ID: " + patientID);
+
+    // ✅ Redirect
+    window.open("log.html");
+}
+    </script>-->
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <h2>Health System</h2>
+    <div class="menu">
+        <a href="homepage.html">Home</a>
+        <a href="#" class="active">Registration</a>
+        <a href="log.php">Login</a>
+    </div>
+</nav>
+
+<!-- MAIN CONTAINER -->
+<div class="main-container">
+
+    <!-- LEFT FORM -->
+    <div class="form-section">
+        <h2>Patient Registration</h2>
+        <div class="ecg">
+            <svg viewBox="0 0 500 100">
+                <polyline 
+                fill="none"
+                stroke="#2c5f8a"
+                stroke-width="3"
+                points="0,50 50,50 70,20 90,80 110,50 160,50 180,30 200,70 220,50 500,50"/>
+            </svg>
+        </div>
+
+        <form  action="regi.php" method="POST">
+            <input type="text" name="full_name" placeholder="Full Name" required>
+            <input type="number" name="age" placeholder="Age" required>
+
+            <select name="gender" required>
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+
+            <input type="text" name="phone" placeholder="Phone Number" required>
+            <input type="email" name="email" placeholder="Email" required>
+
+            <select name="blood_group" required>
+                <option value="">Blood Group</option>
+                <option>A+</option>
+                <option>B+</option>
+                <option>O+</option>
+            </select>
+
+            <textarea name="adress" placeholder="Address" required></textarea>
+
+           <button type="submit" onclick="registerr()">Register</button>
+        </form>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="image-section">
+        <!-- Top big doctor image -->
+        <img src="doctors.jpg" class="big-img">
+
+        <!-- Bottom 2 images -->
+        <div class="small-images">
+            <img src="doc.jpg">
+            <img src="doc.jpg">
+        </div>
+    <div class="feature box">
+        <p style="font-size: 40px;font-weight: bold;color:white ;">Drink enough water to stay healthy.........!!</p>
+        <div class="quote">
+        <h1>Emergency Contact Box</h1>
+        <h3>Ambulance - 108</h3>
+        <h3>Emergency Helpline - 104</h3>
+        </div>
+        
+    </div>
+    </div>
+
+</div>
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Rule-Based Health Decision & Compliance System</p>
+</footer>
+</body>
+</html>

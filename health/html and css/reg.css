@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(120deg, #3a6ea5, #5fa8d3);
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2c5f8a;
+  
+    padding: 12px 20px;
+}
+
+.navbar h2 {
+    color: white;
+    margin: 0;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    padding: 6px 12px;
+}
+
+.menu a.active {
+    background: white;
+    color: #2c5f8a;
+    border-radius: 5px;
+}
+
+/* MAIN LAYOUT */
+.main-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+}
+
+/* FORM */
+.form-section {
+    width: 45%;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.form-section h2 {
+    text-align: center;
+    color: #2c5f8a;;
+}
+
+
+.form-section input,
+.form-section select,
+.form-section textarea {
+    width: 100%;
+    height: 45px;              /* same height */
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;    /* important */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* textarea slightly bigger (optional) */
+.form-section textarea {
+    height: 80px;
+    resize: none;
+}
+
+/* fix number input */
+input[type="number"] {
+    appearance: textfield;
+}
+
+/* BUTTON */
+.form-section button {
+    width: 100%;
+    height: 45px;
+    background: #2c5f8a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+.quote h1,h3{
+    color:white;
+}
+
+/* RIGHT SIDE */
+.image-section {
+    width: 45%;
+}
+
+/* BIG IMAGE */
+.big-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* SMALL IMAGES */
+.small-images {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.small-images img {
+    width: 50%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ECG */
+.ecg svg{
+    width:100%;
+    height:60px;
+}
+
+.ecg polyline{
+    stroke-dasharray: 1000;
+    stroke-dashoffset: 1000;
+    animation: ecgMove 3s linear infinite;
+}
+
+@keyframes ecgMove{
+    to{
+        stroke-dashoffset: 0;
+    }
+}
+footer {
+  background: #2c5f8a;
+    color: white;
+  text-align: center;
+  padding: 10px;
+}

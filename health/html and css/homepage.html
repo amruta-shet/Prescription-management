@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HealthCare Connect</title>
+    <link  rel="stylesheet" href="homepage.css">
+
+
+    <script>
+        function toggleMenu(){
+            let menu = document.getElementById("pat-optn");
+
+            if(menu.style.display === "block"){
+                menu.style.display = "none";
+            } else {
+                menu.style.display = "block";
+            }
+        }
+
+        function goToRegister(){
+            window.location.href = "reg.html";
+        }
+
+        function goToLogin(){
+            window.location.href = "log.php";
+        }
+        function goToDoctor(){
+            window.location.href="login.php";
+        }
+        function goToAdmin(){
+            window.location.href="admin_login.php";
+        }
+    </script>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header>
+    <h1 class="logo">HealthCare Connect</h1>
+
+    <nav class="navbar">
+        <button id="patient-btn" type="button" onclick="toggleMenu()">Patient</button>
+
+        <div id="pat-optn" class="dropdown">
+            <button onclick="goToRegister()">Registration</button>
+            <button onclick="goToLogin()">Login</button>
+        </div>
+
+        <button type="button" onclick="goToDoctor()">Doctor</button>
+
+        <button type="button" onclick="goToAdmin()">Admin</button>
+        
+    </nav>
+
+   
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Your Health, Our Priority</h1>
+        <p>Continue your consultation online and manage your prescriptions easily.</p>
+        <button>Get Started</button>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+    <h2>Our Features</h2>
+
+    <div class="feature-box">
+        <h3>🩺 Online Consultation</h3>
+        <p>Consult your doctor online after visiting the hospital.</p>
+    </div>
+
+    <div class="feature-box">
+        <h3>💊 Prescription Management</h3>
+        <p>Track medicines taken or missed easily.</p>
+    </div>
+
+    <div class="feature-box">
+        <h3>⏰ Medicine Reminder</h3>
+        <p>Set alarms and never miss your medication.</p>
+    </div>
+</section>
+<footer class="footer">
+    <div class="footer-left">
+        <h2>About Us</h2>
+        <p>
+            Established in the year 1961, City Hospital has emerged as a premier healthcare institution providing quality tertiary care...
+        </p>
+    </div>
+
+    <div class="footer-right">
+        <h2>Contact Us</h2>
+        <p>Madhav Nagar, Manipal, Karnataka 576104</p>
+        <p>Email: office.kh@manipal.org</p>
+        <p>Emergency: 0820 2575555</p>
+        <p>Help Desk: 0820 2922761</p>
+        <p>Enquiry: 0820 2571201</p>
+        <p>Customer Care: 0820 2923188</p>
+    </div>
+</footer>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 HealthCare Connect | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
